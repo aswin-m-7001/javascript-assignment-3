@@ -1,0 +1,60 @@
+body {
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.todo-card {
+  background: #ffffff;
+}
+
+h1 {
+  font-weight: bold;
+  color: #333;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px !important;
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  transition: 0.3s;
+}
+
+.list-group-item:hover {
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.task-text {
+  flex: 1;
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.7;
+}
+
+.task-actions button {
+  margin-left: 8px;
+}
+
+@media (max-width: 576px) {
+  .task-text {
+    font-size: 15px;
+  }
+
+  #addTaskBtn {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  #taskInput {
+    font-size: 14px;
+  }
+}
